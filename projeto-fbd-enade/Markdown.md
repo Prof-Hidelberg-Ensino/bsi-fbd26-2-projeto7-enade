@@ -80,4 +80,15 @@ Os arquivos públicos foram separados e ordenados por variáveis diferentes como
 A fonte é oficial, pública, documentada e possui variáveis sobre características de cursos e IES, localização, modalidade, categoria administrativa, organização acadêmica, percepção do processo formativo, infraestrutura, oportunidades acadêmicas e perfil socioeconômico. Essas informações são compatíveis com o subtema escolhido e permitem construir um banco de dados relacional normalizado com rastreabilidade.
 
 ## 10. Fluxo de Trabalho Realizado
- - Divisão do arquivo 1, delimitando os cursos da região NE
+
+1. Download dos microdados do ENADE 2022 no portal do INEP
+2. Delimitação dos cursos da região Nordeste (CO_REGIAO_CURSO = 2)
+3. Extração das variáveis de caracterização:
+   - Identificação: NU_ANO, CO_CURSO, CO_IES
+   - Categorização: CO_CATEGAD, CO_ORGACAD, CO_GRUPO
+   - Localização: CO_MUNIC_CURSO, CO_UF_CURSO, CO_REGIAO_CURSO
+   - Modalidade: CO_MODALIDADE
+4. Criação do arquivo `microdados_ne` com 122.971 registros
+5. Delimitador utilizado: ponto e vírgula (;)
+
+**Observação:** As colunas de notas (NT_GER, NT_CE, NT_FG) ainda serão adicionadas em etapa posterior.
