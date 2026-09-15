@@ -20,7 +20,17 @@ Os microdados são disponibilizados em portal oficial de dados abertos, por meio
 - API: [VALIDAR NO PORTAL OFICIAL].
 - Justificativa do download: os manuais descrevem a disponibilização dos microdados como conjunto de arquivos .txt, acompanhados por dicionário de variáveis e questionários. Não será inventado endpoint de API sem documentação oficial verificável.
 
-## 3. Cobertura
+## 3. Subtemas Descartados
+1. *Subtema 1:* Desigualdade socioeconômica x desempenho acadêmico.
+2. *Subtema 2:* Percepção da infraestrutura/formação x desempenho real.
+3. *Subtema 3 (Escolhido):* **Análise Comparativa de Desempenho Acadêmico entre Instituições Públicas e Privadas no Nordeste por Curso e Mesorregião.**
+- *Justificativa:* Comparar a categoria administrativa por curso em mesorregiões pareadas permite entender a equidade e a qualidade da oferta de ensino superior pública versus particular.
+
+## 4. Perguntas Que Serão Respondidas
+- **Área de Conhecimento**: Em quais áreas específicas de conhecimento (Licenciaturas, Engenharias, Saúde, Etc.) a disparidade de nota geral entre públicas e privadas no Nordeste é mais acentuada?
+- **Por Mesorregiões**: Nas mesorregiões do interior, o desempenho dos cursos privados se equiparam aos das instituições públicas, ou a diferença em favor das públicas aumenta fora das capitais?
+
+## 5. Cobertura
 
 - Cobertura temporal disponível para análise inicial: 2018, 2019, 2021, 2022 e 2023.
 - Edição inicial selecionada: 2022.
@@ -29,7 +39,7 @@ Os microdados são disponibilizados em portal oficial de dados abertos, por meio
 - Critério principal para filtro geográfico: COREGIAOCURSO = 2.
 - Critério alternativo: COUFCURSO IN (21, 22, 23, 24, 25, 26, 27, 28, 29).
 
-## 4. Estrutura da edição de 2022
+## 6. Estrutura da edição de 2022
 
 A edição de 2022 possui 33 arquivos de microdados em formato .txt.
 
@@ -43,7 +53,7 @@ Os arquivos incluem:
 - trajetória educacional;
 - questionário complementar sobre pandemia.
 
-## 5. Regras de importação
+## 7. Regras de importação
 
 - Delimitador: ponto e vírgula (;).
 - Cabeçalho: primeira linha do arquivo.
@@ -53,7 +63,7 @@ Os arquivos incluem:
 - Staging: preservar os valores originais antes de conversão de tipos ou limpeza.
 - Validação: confirmar encoding, cabeçalhos, quantidade de colunas e representação efetiva de nulos nos arquivos reais.
 
-## 6. Limitações e cuidados éticos
+## 8. Limitações e cuidados éticos
 
 Os arquivos públicos foram separados e ordenados por variáveis diferentes como medida de proteção de dados pessoais.
 
@@ -65,9 +75,9 @@ Os arquivos públicos foram separados e ordenados por variáveis diferentes como
 - A infraestrutura disponível é percebida pelos concluintes; não representa auditoria física da IES.
 - As análises devem indicar associação, diferença ou padrão, e não causalidade.
 
-## 7. Justificativa de uso
+## 9. Justificativa de uso
 
 A fonte é oficial, pública, documentada e possui variáveis sobre características de cursos e IES, localização, modalidade, categoria administrativa, organização acadêmica, percepção do processo formativo, infraestrutura, oportunidades acadêmicas e perfil socioeconômico. Essas informações são compatíveis com o subtema escolhido e permitem construir um banco de dados relacional normalizado com rastreabilidade.
 
-## 8. Fluxo de Trabalho Realizado
+## 10. Fluxo de Trabalho Realizado
  - Divisão do arquivo 1, delimitando os cursos da região NE
