@@ -68,3 +68,6 @@ Os arquivos públicos foram separados e ordenados por variáveis diferentes como
 ## 7. Justificativa de uso
 
 A fonte é oficial, pública, documentada e possui variáveis sobre características de cursos e IES, localização, modalidade, categoria administrativa, organização acadêmica, percepção do processo formativo, infraestrutura, oportunidades acadêmicas e perfil socioeconômico. Essas informações são compatíveis com o subtema escolhido e permitem construir um banco de dados relacional normalizado com rastreabilidade.
+
+## 8. Fluxo de Trabalho Realizado
+ - Divisão do arquivo 1, delimitando os cursos da região NE
