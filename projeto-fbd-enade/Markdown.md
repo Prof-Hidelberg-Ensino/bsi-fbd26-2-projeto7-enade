@@ -92,3 +92,16 @@ A fonte é oficial, pública, documentada e possui variáveis sobre característ
 5. Delimitador utilizado: ponto e vírgula (;)
 
 **Observação:** As colunas de notas (NT_GER, NT_CE, NT_FG) ainda serão adicionadas em etapa posterior.
+## 11. Divisão de Responsabilidades das Etapas
+1. Identificação: Todos
+2. Sugestão de temas: Todos
+3. Delimitação do tema: Todos
+4. Revisão dos arquivos e extração das variáveis: Luiz
+5. Divisão do arquivo para o subtema: Leandro
+6. Construção do Slide de Apresentação e cópia em PDF: Samuel
+7. Atualização do Markdown: David Kauã, Mateus
+
+## 12. Relatório Resumido com as Reuniões
+1. Reunião 1: 12/09/2026: 19:00 - Definindo subtemas, responsabilidades e forma de atuação.
+2. Reunião 2: 14/09/2026: 19:00 - Construção inicial do projeto e divisão de arquivos.
+3. Reunião 3: 15/09/2026: 09:30 - Elaboração da apresentação e organização do Markdown.
