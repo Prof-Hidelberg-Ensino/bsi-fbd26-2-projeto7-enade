@@ -604,3 +604,12 @@ ORDER BY v.tp_componente, media_nota DESC;
 
 ---
 *Relatório técnico gerado para o Entregável 01 da 2ª VA — Fundamentos de Bancos de Dados (2026.2).*
+
+### Dashboard
+1. Instalar Java 11+ e baixar o metabase.jar v0.50.26
+2. Na raiz do projeto:
+   $env:MB_DB_FILE = "$PWD\metabase\data\metabase.db"
+   java -jar caminho\metabase.jar
+3. Acessar http://localhost:3000 (login: davidkaua270@gmail.com, senha: 12369123)
+4. <img width="595" height="477" alt="Print dashboard" src="https://github.com/user-attachments/assets/c28ddf57-e353-4dc7-9cb6-4a32e95c70de" />
+)
